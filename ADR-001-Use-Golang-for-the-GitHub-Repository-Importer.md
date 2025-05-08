@@ -1,5 +1,5 @@
 **Status**: Accepted  
-**Date**: 2025-05-07  
+**Date**: 2024-XX-XX  
 **Category**: Architectural Decision Record (ADR)  
 **Context**: Language selection for GitHub automation tooling
 
