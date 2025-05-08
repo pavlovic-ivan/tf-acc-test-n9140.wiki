@@ -1,5 +1,5 @@
 **Status**: Accepted  
-**Date**: 2025-01-22  
+**Date**: 2024-09-20  
 **Category**: Architectural Decision Record (ADR)  
 **Context**: Repository provisioning abstraction
 
