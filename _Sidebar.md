@@ -1,2 +1,0 @@
-- [Architecture Decision Records (ADRs)](Home.md):
-  - [ADR 0001: First ADR](ADR-0001-first-adr.md)
