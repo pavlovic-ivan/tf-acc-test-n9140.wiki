@@ -1,4 +1,4 @@
 - [Home](Home.md)
 - DRs
-  - [SDR-0001](drs/DR-0001.md)
+  - [SDR-0001](drs/DR-0001-just-a-test.md)
   - [SDR-0002](drs/DR-0002.md)
