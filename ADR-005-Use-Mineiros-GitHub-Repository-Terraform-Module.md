@@ -22,7 +22,7 @@ Terraform provides a native GitHub provider, but working with raw resources dire
 
 ## 🧠 Decision
 
-We chose to use the [`mineiros-io/terraform-github-repository`](https://github.com/mineiros-io/terraform-github-repository) community module to define and manage GitHub repositories in a reusable, maintainable way.
+We chose to use the [`mineiros-io/terraform-github-repository`](https://github.com/mineiros-io/terraform-github-repository) community module to define and manage GitHub repositories in a reusable, maintainable way, and we chose to **vendor** it.
 
 ---
 
